@@ -48,7 +48,14 @@
 
         <!-- Bootstrap and styles-->
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="css/pricing-base.css">
+        <link rel="stylesheet" href="css/pricing-table.css">
+        <link rel="stylesheet" href="css/pricing-tabs.css">
+        <link rel="stylesheet" href="css/pricing-legend.css">
+
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="js/pricing-deeplink.js" defer></script>
+
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <style>
             .main-caption-wrapper {
@@ -93,6 +100,14 @@
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="#services">Služby</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#prices" role="button" data-bs-toggle="dropdown" aria-expanded="false">Ceník</a>
+                            <ul class="dropdown-menu dropdown-menu-dark">
+                                <li><a class="dropdown-item" href="#pricing-zs">Základní škola</a></li>
+                                <li><a class="dropdown-item" href="#pricing-ss">Střední škola</a></li>
+                                <li><a class="dropdown-item" href="#pricing-vs">Vysoká škola</a></li>
+                            </ul>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="#about">Lektorka</a>
@@ -189,8 +204,250 @@
             <hr>
             <h2>Ceník</h2>
             <hr>
-            <div id="prices-inner" class="row p-6">
-                <img src="img/pricing.png" alt="Ceník" class="d-block w-100 h-auto">
+            <ul class="nav nav-underline nav-fill pricing-tabs mb-3" id="pricingTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="zs-tab" data-bs-toggle="pill" data-bs-target="#pricing-zs" type="button" role="tab"
+                            aria-controls="pricing-zs" aria-selected="true">
+                        <span class="d-none d-sm-inline">Základní škola</span><span class="d-sm-none">ZŠ</span>
+                        <span class="price-tab-from d-block">od 320 Kč / h</span>
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="ss-tab" data-bs-toggle="pill" data-bs-target="#pricing-ss" type="button" role="tab" aria-controls="pricing-ss"
+                            aria-selected="false">
+                        <span class="d-none d-sm-inline">Střední škola</span><span class="d-sm-none">SŠ</span>
+                        <span class="price-tab-from d-block">od 370 Kč / h</span>
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="vs-tab" data-bs-toggle="pill" data-bs-target="#pricing-vs" type="button" role="tab" aria-controls="pricing-vs"
+                            aria-selected="false">
+                        <span class="d-none d-sm-inline">Vysoká škola</span><span class="d-sm-none">VŠ</span>
+                        <span class="price-tab-from d-block">od 550 Kč / h</span>
+                    </button>
+                </li>
+            </ul>
+            <div class="tab-content" id="pricingTabContent">
+                <div class="tab-pane fade show active" id="pricing-zs" role="tabpanel" aria-labelledby="zs-tab" tabindex="0">
+                    <h3 class="h5 fw-bold mb-1">Ceník pro žáky základních škol</h3>
+                    <p class="text-body-secondary small mb-3">Cena za lekci nebo balíček podle počtu studentů.</p>
+                    <div class="pricing-table-wrap">
+                        <div class="table-responsive">
+                            <table class="table align-middle mb-0 pricing-table">
+                                <thead>
+                                <tr>
+                                    <th scope="col">
+                                <span class="visually-hidden">Počet studentů</span>
+                                    </th>
+                                    <th scope="col">1 lekce</th>
+                                    <th scope="col">10 lekcí</th>
+                                    <th scope="col" class="pricing-col--best">20 lekcí</th>
+                                </tr>
+                                </thead>
+                                <tbody>
+                                <tr>
+                                    <th scope="row">
+                                        1 student
+                                        <div class="price-sub">prezenčně/online</div>
+                                    </th>
+                                    <td>
+                                        <div class="price-main">550 <small>Kč</small></div>
+                                    </td>
+                                    <td>
+                                        <div class="price-main">500 <small>Kč / h</small></div>
+                                        <div class="price-sub">5 000 Kč balíček</div>
+                                    </td>
+                                    <td class="pricing-col--best">
+                                        <div class="price-main">450 <small>Kč / h</small></div>
+                                        <div class="price-sub">9 000 Kč balíček</div>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <th scope="row">
+                                        2 studenti
+                                        <div class="price-sub">prezenčně</div>
+                                    </th>
+                                    <td>
+                                        <div class="price-main">400 <small>Kč / žák</small></div>
+                                <div class="price-sub">800 Kč balíček</div>
+                                    </td>
+                                    <td>
+                                        <div class="price-main">370 <small>Kč / žák</small></div>
+                                        <div class="price-sub">3 700 Kč balíček</div>
+                                    </td>
+                                    <td class="pricing-col--best">
+                                        <div class="price-main">350 <small>Kč / žák</small></div>
+                                        <div class="price-sub">7 000 Kč balíček</div>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <th scope="row">
+                                        3 studenti
+                                        <div class="price-sub">online</div>
+                                    </th>
+                                    <td>
+                                        <div class="price-main">370 <small>Kč / žák</small></div>
+                                <div class="price-sub">1 110 Kč balíček</div>
+                                    </td>
+                                    <td>
+                                        <div class="price-main">350 <small>Kč / žák</small></div>
+                                        <div class="price-sub">3 500 Kč balíček</div>
+                                    </td>
+                                    <td class="pricing-col--best pricing-cell--highlight">
+                                        <div class="price-main">320 <small>Kč / žák</small></div>
+                                        <div class="price-sub">6 400 Kč balíček</div>
+                                    </td>
+                                </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="pricing-ss" role="tabpanel" aria-labelledby="ss-tab" tabindex="0">
+                    <h3 class="h5 fw-bold mb-1">Ceník pro žáky středních škol</h3>
+                    <p class="text-body-secondary small mb-3">Cena za lekci nebo balíček podle počtu studentů.</p>
+                    <div class="pricing-table-wrap">
+                        <div class="table-responsive">
+                            <table class="table align-middle mb-0 pricing-table">
+                                <thead>
+                                <tr>
+                                    <th scope="col">
+                                <span class="visually-hidden">Počet studentů</span>
+                                    </th>
+                                    <th scope="col">1 lekce</th>
+                                    <th scope="col">10 lekcí</th>
+                                    <th scope="col" class="pricing-col--best">20 lekcí</th>
+                                </tr>
+                                </thead>
+                                <tbody>
+                                <tr>
+                                    <th scope="row">
+                                        1 student
+                                        <div class="price-sub">prezenčně/online</div>
+                                    </th>
+                                    <td>
+                                        <div class="price-main">600 <small>Kč</small></div>
+                                    </td>
+                                    <td>
+                                        <div class="price-main">550 <small>Kč / h</small></div>
+                                        <div class="price-sub">5 500 Kč balíček</div>
+                                    </td>
+                                    <td class="pricing-col--best">
+                                        <div class="price-main">500 <small>Kč / h</small></div>
+                                        <div class="price-sub">10 000 Kč balíček</div>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <th scope="row">
+                                        2 studenti
+                                        <div class="price-sub">prezenčně</div>
+                                    </th>
+                                    <td>
+                                        <div class="price-main">450 <small>Kč / žák</small></div>
+                                <div class="price-sub">900 Kč balíček</div>
+                                    </td>
+                                    <td>
+                                        <div class="price-main">420 <small>Kč / žák</small></div>
+                                        <div class="price-sub">4 200 Kč balíček</div>
+                                    </td>
+                                    <td class="pricing-col--best">
+                                        <div class="price-main">400 <small>Kč / žák</small></div>
+                                        <div class="price-sub">8 000 Kč balíček</div>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <th scope="row">
+                                        3 studenti
+                                        <div class="price-sub">online</div>
+                                    </th>
+                                    <td>
+                                        <div class="price-main">420 <small>Kč / žák</small></div>
+                                <div class="price-sub">1 260 Kč balíček</div>
+                                    </td>
+                                    <td>
+                                        <div class="price-main">400 <small>Kč / žák</small></div>
+                                        <div class="price-sub">4 000 Kč balíček</div>
+                                    </td>
+                                    <td class="pricing-col--best pricing-cell--highlight">
+                                        <div class="price-main">370 <small>Kč / žák</small></div>
+                                        <div class="price-sub">7 400 Kč balíček</div>
+                                    </td>
+                                </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="pricing-vs" role="tabpanel" aria-labelledby="vs-tab" tabindex="0">
+                    <h3 class="h5 fw-bold mb-1">Ceník pro studenty vysokých škol</h3>
+                    <p class="text-body-secondary small mb-3">Cena za lekci nebo balíček podle počtu studentů.</p>
+                    <div class="pricing-table-wrap">
+                        <div class="table-responsive">
+                            <table class="table align-middle mb-0 pricing-table">
+                                <thead>
+                                <tr>
+                                    <th scope="col">
+                                <span class="visually-hidden">Počet studentů</span>
+                                    </th>
+                                    <th scope="col">1 lekce</th>
+                                    <th scope="col">10 lekcí</th>
+                                    <th scope="col" class="pricing-col--best">20 lekcí</th>
+                                </tr>
+                                </thead>
+                                <tbody>
+                                <tr>
+                                    <th scope="row">
+                                        1 student
+                                        <div class="price-sub">prezenčně/online</div>
+                                    </th>
+                                    <td>
+                                        <div class="price-main">650 <small>Kč</small></div>
+                                    </td>
+                                    <td>
+                                        <div class="price-main">600 <small>Kč / h</small></div>
+                                        <div class="price-sub">6 000 Kč balíček</div>
+                                    </td>
+                                    <td class="pricing-col--best pricing-cell--highlight">
+                                        <div class="price-main">550 <small>Kč / h</small></div>
+                                        <div class="price-sub">11 000 Kč balíček</div>
+                                    </td>
+                                </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-4">
+                <p class="pricing-legend-title">Důležité informace k výuce a platbě</p>
+                <dl class="pricing-legend-grid mb-0">
+                    <div class="pricing-legend-item">
+                        <dt>Zkušební lekce</dt>
+                        <dd>Před zakoupením balíčku si můžete objednat 1 samostatnou zkušební lekci (odpovídá ceně samostatné lekce, dle ceníku).</dd>
+                    </div>
+                    <div class="pricing-legend-item pricing-legend-item--half">
+                        <dt>Prezenční výuka</dt>
+                        <dd>Probíhá osobně v Ostravě-Porubě (individuálně pro 1 žáka nebo ve dvojici). Platba probíhá v hotovosti na místě.</dd>
+                    </div>
+                    <div class="pricing-legend-item pricing-legend-item--half">
+                        <dt>Online výuka</dt>
+                        <dd>Probíhá individuálně (1 žák) nebo ve skupince (3 žáci).</dd>
+                    </div>
+                    <div class="pricing-legend-item">
+                        <dt>Otevírání skupin</dt>
+                        <dd>Výuka v prezenční dvojici i v online trojici se otevírá pouze po přihlášení celé skupinky společně (např. spolužáci či kamarádi).</dd>
+                    </div>
+                    <div class="pricing-legend-item pricing-legend-item--inline">
+                        <dt>Zrušení lekce</dt>
+                        <dd>Prosím aspoň 24 hodin předem.</dd>
+                    </div>
+                </dl>
             </div>
         </div>
 

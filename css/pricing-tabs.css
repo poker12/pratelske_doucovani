@@ -1,0 +1,32 @@
+/* Ceník: záložky ZŠ / SŠ / VŠ (podtržení) */
+
+/* Záložky jako podtržení */
+.pricing-tabs {
+  border-bottom: 1px solid var(--pr-line);
+}
+
+.pricing-tabs .nav-link {
+  min-height: 3.5rem;
+  padding: 0.45rem 0.75rem;
+  line-height: 1.2;
+  font-weight: 600;
+  color: var(--bs-secondary-color);
+  border-bottom: 3px solid transparent;
+  margin-bottom: -1px;
+}
+
+.pricing-tabs .nav-link.active {
+  color: var(--pr-ink);
+  border-bottom-color: var(--pr-ink);
+}
+
+.pricing-tabs .nav-link:focus-visible {
+  outline: 2px solid var(--pr-ink);
+  outline-offset: 2px;
+}
+
+.price-tab-from {
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--bs-secondary-color);
+}
