@@ -1,0 +1,41 @@
+/* =========================================================
+   Home page: hero image and utilities
+   ========================================================= */
+
+/* Hero image with overlaid heading */
+.main-caption-wrapper {
+  display: inline-block;
+  position: relative;
+}
+
+.main-caption-wrapper .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 210, 210, 0.25);
+  color: black;
+}
+
+.main-caption-wrapper .header {
+  top: 40%;
+  position: absolute;
+  text-align: left;
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+.main-caption-wrapper h1 {
+  font-size: 24px;
+}
+
+/* Thicker divider line */
+.hr-thick {
+  border: 1px solid;
+}
+
+/* Name of the lecturer in the "O lektorce" card */
+.card-title h3 {
+  font-size: 32px;
+}

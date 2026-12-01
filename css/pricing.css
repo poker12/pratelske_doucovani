@@ -1,0 +1,255 @@
+/* =========================================================
+   Ceník: variables, tabs, table, legend, mobile
+   ========================================================= */
+
+/* --- Colors and radii (applies only inside #prices) --- */
+#prices {
+  --pricing-ink: #212529;
+  --pricing-mid: #495057;
+  --pricing-tint: rgba(var(--bs-body-color-rgb), 0.05);
+  --pricing-tint-strong: rgba(var(--bs-body-color-rgb), 0.10);
+  --pricing-line: rgba(var(--bs-body-color-rgb), 0.12);
+  --pricing-radius-lg: 1rem;
+  --pricing-radius-md: 0.75rem;
+}
+
+/* Table heading with accent */
+.pricing-title {
+  border-left: 3px solid var(--pricing-ink);
+  padding-left: 0.6rem;
+}
+
+/* --- ZŠ / SŠ / VŠ tabs (underline) --- */
+.pricing-tabs {
+  border-bottom: 1px solid var(--pricing-line);
+}
+
+.pricing-tabs .nav-link {
+  min-height: 3.5rem;
+  padding: 0.45rem 0.75rem;
+  line-height: 1.2;
+  font-weight: 600;
+  color: var(--bs-secondary-color);
+  border-bottom: 3px solid transparent;
+  margin-bottom: -1px;
+}
+
+.pricing-tabs .nav-link.active {
+  color: var(--pricing-ink);
+  border-bottom-color: var(--pricing-ink);
+}
+
+.pricing-tabs .nav-link:focus-visible {
+  outline: 2px solid var(--pricing-ink);
+  outline-offset: 2px;
+}
+
+.pricing-tab-from {
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--bs-secondary-color);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #pricingTabContent .tab-pane {
+    transition: none;
+  }
+}
+
+/* --- Table: wrapper, header, cells --- */
+.pricing-table-wrap {
+  border-radius: var(--pricing-radius-lg);
+  overflow: hidden;
+  background: var(--bs-body-bg);
+}
+
+.pricing-table {
+  font-variant-numeric: tabular-nums;
+}
+
+/* First column shrinks to content width (text + badge) + padding */
+.pricing-table th:first-child {
+  width: 1%;
+}
+
+.pricing-table thead th:not(:first-child) {
+  width: 24%;
+}
+
+.pricing-label {
+  width: fit-content;
+}
+
+.pricing-table tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+.pricing-table thead th {
+  padding: 1rem 1.25rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--bs-white);
+  background-color: var(--pricing-ink);
+  border-bottom: 0;
+  text-align: center;
+}
+
+.pricing-table thead th:first-child {
+  background-color: var(--bs-body-bg);
+}
+
+.pricing-table thead th.pricing-col--best {
+  background-color: var(--pricing-mid);
+}
+
+.pricing-table tbody th[scope="row"],
+.pricing-table tbody td {
+  padding: 1.125rem 1.25rem;
+}
+
+.pricing-table tbody th[scope="row"] {
+  font-weight: 600;
+  white-space: nowrap;
+  background-color: var(--bs-tertiary-bg);
+  border-right: 1px solid var(--pricing-line);
+}
+
+.pricing-table tbody td {
+  border-color: var(--pricing-line);
+  border-left: 1px solid var(--pricing-line);
+  text-align: center;
+}
+
+/* --- Prices in cells --- */
+.pricing-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.25rem;
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.pricing-main small {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--bs-secondary-color);
+}
+
+.pricing-sub {
+  font-size: 0.75rem;
+  color: var(--bs-secondary-color);
+  margin-top: 0.2rem;
+}
+
+/* Teaching format as a label on the row heading (label is always inside .pricing-label) */
+.pricing-label .pricing-sub {
+  display: table;
+  font-size: 0.7rem;
+  color: var(--bs-body-color);
+  background-color: var(--bs-body-bg);
+  border: 1px solid var(--bs-border-color);
+  border-radius: 999px;
+  padding: 0.1rem 0.55rem;
+  margin-top: 0.2rem;
+}
+
+/* Highlighted column and recommended cells */
+.pricing-table tbody td.pricing-col--best {
+  background-color: var(--pricing-tint);
+}
+
+.pricing-table tbody td.pricing-cell--highlight {
+  background-color: var(--pricing-tint-strong);
+  box-shadow: inset 0 0 0 2px var(--pricing-ink);
+}
+
+/* --- Legend below the pricing table: card grid --- */
+.pricing-legend-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--pricing-ink);
+  margin-bottom: 0.6rem;
+}
+
+.pricing-legend-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+/* Default card is half-width (auto); --full spans the full width */
+.pricing-legend-item {
+  background-color: var(--bs-tertiary-bg);
+  border-radius: var(--pricing-radius-md);
+  padding: 0.7rem 0.9rem;
+}
+
+.pricing-legend-item--full {
+  grid-column: 1 / -1;
+}
+
+.pricing-legend-item dt {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--pricing-ink);
+  margin-bottom: 0.15rem;
+}
+
+.pricing-legend-item dd {
+  margin: 0;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: var(--bs-secondary-color);
+}
+
+.pricing-legend-item--inline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 0.5rem;
+}
+
+.pricing-legend-item--inline dt {
+  margin-bottom: 0;
+}
+
+/* --- Mobile (up to 576px): all overrides in one place --- */
+@media (max-width: 576px) {
+  .pricing-table thead th {
+    padding: 0.6rem 0.35rem;
+    font-size: 0.8rem;
+  }
+
+  .pricing-table tbody th[scope="row"] {
+    padding: 0.6rem 0.4rem;
+    white-space: normal;
+    font-size: 0.85rem;
+  }
+
+  .pricing-table tbody td {
+    padding: 0.6rem 0.35rem;
+  }
+
+  .pricing-main {
+    font-size: 1rem;
+  }
+
+  .pricing-main small {
+    font-size: 0.65rem;
+  }
+
+  .pricing-sub {
+    font-size: 0.65rem;
+  }
+
+  .pricing-legend-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pricing-legend-item {
+    padding: 0.6rem 0.75rem;
+  }
+}

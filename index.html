@@ -1,15 +1,15 @@
 <!doctype html>
-<!--<html lang="cs" data-bs-theme="dark">-->
 <html lang="cs">
     <head>
         <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Doučování matematiky a fyziky online nebo v Ostravě</title>
         <link rel="icon" type="image/x-icon" href="img/favicon.ico"/>
         <meta name="description" content="Doučování matematiky a fyziky, příprava na přijímací zkoušky pro žáky základních škol. Výuka osobně v Ostravě-Porubě nebo online po celé ČR.">
         <meta name="keywords"
               content="Doučování, Matematika, Fyzika, CERMAT, Přijímací zkoušky, přijímačky ma střední, doučování Ostrava, Ostrava, matika, fyzika, matika ZŠ, fyzika ZŠ, matematika střední škola, matematika 2. stupeň, 2. stupeň, doučko, poruba, doučování matematiky ostrava, doučování fyziky ostrava, doučování ostrava, doučování ostrava-poruba, doučování matematiky ostrava-poruba, doučování fyziky ostrava-poruba, příprava na přijímací zkoušky, online, doučování online, doučování matematiky online, doučování fyziky online, Eliška Nováková, Nováková, matematika online, fyzika online">
 
-        <!-- Metadata for search engines (and SEO)-->
+        <!-- Metadata for search engines (SEO) -->
         <script type="application/ld+json">
             {
                 "@context": "https://schema.org",
@@ -31,14 +31,10 @@
         <meta property="og:image:secure_url" content="https://www.pratelske-doucovani.cz/img/main.jpg"/>
         <meta property="og:image" content="https://www.pratelske-doucovani.cz/img/main.jpg" />
 
-        <!-- fb comments administration section -->
-<!--        <meta property="fb:admins" content="{YOUR_FACEBOOK_USER_ID_1}"/>-->
-<!--        <meta property="fb:admins" content="{YOUR_FACEBOOK_USER_ID_2}"/>-->
-
         <meta name="twitter:card" content="summary_large_image">
 
-        <!-- Change the title of the page dynamically after loading and avoid the site name in search results-->
-        <script type="text/javascript">
+        <!-- Change the page title dynamically after load to avoid the site name in search results -->
+        <script>
             function changePageTitle() {
                 var newTitle = document.title;
                 document.title = newTitle + " | Přátelské doučování";
@@ -46,46 +42,21 @@
             changePageTitle();
         </script>
 
-        <!-- Bootstrap and styles-->
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
-        <link rel="stylesheet" href="css/pricing-base.css">
-        <link rel="stylesheet" href="css/pricing-table.css">
-        <link rel="stylesheet" href="css/pricing-tabs.css">
-        <link rel="stylesheet" href="css/pricing-legend.css">
+        <!-- Bootstrap -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous" integrity="sha256-nKrJd6CvDCIpq9OX7uM0WJnEAg2ioaC3EcHMVD/jcZ0=">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js" crossorigin="anonymous" integrity="sha256-rs98T2QguTYrysS3I/ILYXg1ufLcWwex6VpjAA4s62w="></script>
 
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Styles-->
+        <link rel="stylesheet" href="css/site.css">
+        <link rel="stylesheet" href="css/pricing.css">
+
+        <!-- Scripts-->
         <script src="js/pricing-deeplink.js" defer></script>
-
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <style>
-            .main-caption-wrapper {
-                display: inline-block;
-                position: relative;
-            }
-
-            .main-caption-wrapper .overlay {
-                position: absolute;
-                top: 0;
-                left: 0;
-                width:100%;
-                height:100%;
-                background-color: rgba(255, 210, 210, 0.25);
-                color:black;
-            }
-
-            .main-caption-wrapper .header {
-                top: 40%;
-                position: absolute;
-                text-align: left;
-                width: 100%;
-                background-color: rgba(255, 255, 255, 0.9);
-            }
-        </style>
     </head>
 
     <body>
         <div id="fb-root"></div>
-        <script async defer crossorigin="anonymous" src="https://connect.facebook.net/cs_CZ/sdk.js#xfbml=1&version=v19.0" nonce="vwiGYeTJ"></script>
+        <script async crossorigin="anonymous" src="https://connect.facebook.net/cs_CZ/sdk.js#xfbml=1&version=v19.0"></script>
 
         <div id="header" class="container-fluid text-bg-dark">
             <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
@@ -128,7 +99,7 @@
                 <img src="img/main.jpg" class="img-fluid" alt="Doučování matematiky a fyziky">
                 <div class="overlay">
                     <div class="header shadow p-3">
-                        <h1 style="font-size: 24px;">
+                        <h1>
                             Doučování matematiky a fyziky online nebo v Ostravě
                         </h1>
                         Lekce pro žáky základních škol a příprava na přijímací zkoušky na střední školy.
@@ -138,7 +109,7 @@
         </div>
         <div id="cite" class="container p-3 col-lg-5">
             <div class="container px-4">
-                <hr style="border: 1px solid;">
+                <hr class="hr-thick">
                     <blockquote class="blockquote">
                         <p class="lead text-center">
                             <i>
@@ -146,10 +117,10 @@
                             </i>
                         </p>
                     </blockquote>
-                <hr style="border: 1px solid;">
+                <hr class="hr-thick">
             </div>
             <div class="container px-4">
-                <hr style="border: 1px solid;">
+                <hr class="hr-thick">
                 <blockquote class="blockquote">
                     <p class="lead text-center">
                         <i>
@@ -157,7 +128,7 @@
                         </i>
                     </p>
                 </blockquote>
-                <hr style="border: 1px solid;">
+                <hr class="hr-thick">
             </div>
         </div>
         <div id="services" class="container col-lg-5">
@@ -166,7 +137,7 @@
             <hr>
             <div id="services-inner" class="row p-3">
                 <div id="services-inner-img" class="col-sm-6">
-                    <img src="img/offer.jpg" class="img-fluid" alt="Nabízené služby image">
+                    <img src="img/offer.jpg" class="img-fluid" alt="Nabízené služby">
                 </div>
                 <div id="services-inner-text" class="col-sm-6">
                     <h3>Vyučovací hodina<br>(60 minut)</h3>
@@ -182,7 +153,7 @@
             <div id="services-inner-row" class="row p-3">
                 <div id="service-item-online" class="col-sm-6">
                     <h3>Online</h3>
-                    <hr style="border: 1px solid;">
+                    <hr class="hr-thick">
                     <p>
                         Online forma doučování probíhá přes <a href="https://meet.google.com/" class="link-secondary">Google Meet</a>, stačí jen rozkliknout
                         odkaz zaslaný do emailu a požádat o připojení. Při hovoru student vidí mě, dále sdílené příklady, do kterých si
@@ -193,7 +164,7 @@
                 </div>
                 <div id="service-item-personally" class="col-sm-6">
                     <h3>Osobně</h3>
-                    <hr style="border: 1px solid;">
+                    <hr class="hr-thick">
                     <p>
                         Osobní formu doučování nabízím v Ostravě-Porubě.
                     </p>
@@ -209,27 +180,27 @@
                     <button class="nav-link active" id="zs-tab" data-bs-toggle="pill" data-bs-target="#pricing-zs" type="button" role="tab"
                             aria-controls="pricing-zs" aria-selected="true">
                         <span class="d-none d-sm-inline">Základní škola</span><span class="d-sm-none">ZŠ</span>
-                        <span class="price-tab-from d-block">od 320 Kč / h</span>
+                        <span class="pricing-tab-from d-block">od 320 Kč / h</span>
                     </button>
                 </li>
                 <li class="nav-item" role="presentation">
                     <button class="nav-link" id="ss-tab" data-bs-toggle="pill" data-bs-target="#pricing-ss" type="button" role="tab" aria-controls="pricing-ss"
                             aria-selected="false">
                         <span class="d-none d-sm-inline">Střední škola</span><span class="d-sm-none">SŠ</span>
-                        <span class="price-tab-from d-block">od 370 Kč / h</span>
+                        <span class="pricing-tab-from d-block">od 370 Kč / h</span>
                     </button>
                 </li>
                 <li class="nav-item" role="presentation">
                     <button class="nav-link" id="vs-tab" data-bs-toggle="pill" data-bs-target="#pricing-vs" type="button" role="tab" aria-controls="pricing-vs"
                             aria-selected="false">
                         <span class="d-none d-sm-inline">Vysoká škola</span><span class="d-sm-none">VŠ</span>
-                        <span class="price-tab-from d-block">od 550 Kč / h</span>
+                        <span class="pricing-tab-from d-block">od 550 Kč / h</span>
                     </button>
                 </li>
             </ul>
             <div class="tab-content" id="pricingTabContent">
                 <div class="tab-pane fade show active" id="pricing-zs" role="tabpanel" aria-labelledby="zs-tab" tabindex="0">
-                    <h3 class="h5 fw-bold mb-1">Ceník pro žáky základních škol</h3>
+                    <h3 class="pricing-title h5 fw-bold mb-1">Ceník pro žáky základních škol</h3>
                     <p class="text-body-secondary small mb-3">Cena za lekci nebo balíček podle počtu studentů.</p>
                     <div class="pricing-table-wrap">
                         <div class="table-responsive">
@@ -247,63 +218,63 @@
                                 <tbody>
                                 <tr>
                                     <th scope="row">
-                                        <div class="price-label">
+                                        <div class="pricing-label">
                                             1 student
-                                            <div class="price-sub">prezenčně/online</div>
+                                            <div class="pricing-sub">prezenčně/online</div>
                                         </div>
                                     </th>
                                     <td>
-                                        <div class="price-main">550 <small>Kč</small></div>
+                                        <div class="pricing-main">550 <small>Kč</small></div>
                                     </td>
                                     <td>
-                                        <div class="price-main">500 <small>Kč / h</small></div>
-                                        <div class="price-sub">5 000 Kč balíček</div>
+                                        <div class="pricing-main">500 <small>Kč / h</small></div>
+                                        <div class="pricing-sub">5 000 Kč balíček</div>
                                     </td>
                                     <td class="pricing-col--best">
-                                        <div class="price-main">450 <small>Kč / h</small></div>
-                                        <div class="price-sub">9 000 Kč balíček</div>
+                                        <div class="pricing-main">450 <small>Kč / h</small></div>
+                                        <div class="pricing-sub">9 000 Kč balíček</div>
                                     </td>
                                 </tr>
 
                                 <tr>
                                     <th scope="row">
-                                        <div class="price-label">
+                                        <div class="pricing-label">
                                             2 studenti
-                                            <div class="price-sub">prezenčně</div>
+                                            <div class="pricing-sub">prezenčně</div>
                                         </div>
                                     </th>
                                     <td>
-                                        <div class="price-main">400 <small>Kč / žák</small></div>
-                                <div class="price-sub">800 Kč balíček</div>
+                                        <div class="pricing-main">400 <small>Kč / žák</small></div>
+                                <div class="pricing-sub">800 Kč balíček</div>
                                     </td>
                                     <td>
-                                        <div class="price-main">370 <small>Kč / žák</small></div>
-                                        <div class="price-sub">3 700 Kč balíček</div>
+                                        <div class="pricing-main">370 <small>Kč / žák</small></div>
+                                        <div class="pricing-sub">3 700 Kč balíček</div>
                                     </td>
                                     <td class="pricing-col--best">
-                                        <div class="price-main">350 <small>Kč / žák</small></div>
-                                        <div class="price-sub">7 000 Kč balíček</div>
+                                        <div class="pricing-main">350 <small>Kč / žák</small></div>
+                                        <div class="pricing-sub">7 000 Kč balíček</div>
                                     </td>
                                 </tr>
 
                                 <tr>
                                     <th scope="row">
-                                        <div class="price-label">
+                                        <div class="pricing-label">
                                             3 studenti
-                                            <div class="price-sub">online</div>
+                                            <div class="pricing-sub">online</div>
                                         </div>
                                     </th>
                                     <td>
-                                        <div class="price-main">370 <small>Kč / žák</small></div>
-                                <div class="price-sub">1 110 Kč balíček</div>
+                                        <div class="pricing-main">370 <small>Kč / žák</small></div>
+                                <div class="pricing-sub">1 110 Kč balíček</div>
                                     </td>
                                     <td>
-                                        <div class="price-main">350 <small>Kč / žák</small></div>
-                                        <div class="price-sub">3 500 Kč balíček</div>
+                                        <div class="pricing-main">350 <small>Kč / žák</small></div>
+                                        <div class="pricing-sub">3 500 Kč balíček</div>
                                     </td>
                                     <td class="pricing-col--best pricing-cell--highlight">
-                                        <div class="price-main">320 <small>Kč / žák</small></div>
-                                        <div class="price-sub">6 400 Kč balíček</div>
+                                        <div class="pricing-main">320 <small>Kč / žák</small></div>
+                                        <div class="pricing-sub">6 400 Kč balíček</div>
                                     </td>
                                 </tr>
                                 </tbody>
@@ -313,7 +284,7 @@
                 </div>
 
                 <div class="tab-pane fade" id="pricing-ss" role="tabpanel" aria-labelledby="ss-tab" tabindex="0">
-                    <h3 class="h5 fw-bold mb-1">Ceník pro žáky středních škol</h3>
+                    <h3 class="pricing-title h5 fw-bold mb-1">Ceník pro žáky středních škol</h3>
                     <p class="text-body-secondary small mb-3">Cena za lekci nebo balíček podle počtu studentů.</p>
                     <div class="pricing-table-wrap">
                         <div class="table-responsive">
@@ -331,63 +302,63 @@
                                 <tbody>
                                 <tr>
                                     <th scope="row">
-                                        <div class="price-label">
+                                        <div class="pricing-label">
                                             1 student
-                                            <div class="price-sub">prezenčně/online</div>
+                                            <div class="pricing-sub">prezenčně/online</div>
                                         </div>
                                     </th>
                                     <td>
-                                        <div class="price-main">600 <small>Kč</small></div>
+                                        <div class="pricing-main">600 <small>Kč</small></div>
                                     </td>
                                     <td>
-                                        <div class="price-main">550 <small>Kč / h</small></div>
-                                        <div class="price-sub">5 500 Kč balíček</div>
+                                        <div class="pricing-main">550 <small>Kč / h</small></div>
+                                        <div class="pricing-sub">5 500 Kč balíček</div>
                                     </td>
                                     <td class="pricing-col--best">
-                                        <div class="price-main">500 <small>Kč / h</small></div>
-                                        <div class="price-sub">10 000 Kč balíček</div>
+                                        <div class="pricing-main">500 <small>Kč / h</small></div>
+                                        <div class="pricing-sub">10 000 Kč balíček</div>
                                     </td>
                                 </tr>
 
                                 <tr>
                                     <th scope="row">
-                                        <div class="price-label">
+                                        <div class="pricing-label">
                                             2 studenti
-                                            <div class="price-sub">prezenčně</div>
+                                            <div class="pricing-sub">prezenčně</div>
                                         </div>
                                     </th>
                                     <td>
-                                        <div class="price-main">450 <small>Kč / žák</small></div>
-                                <div class="price-sub">900 Kč balíček</div>
+                                        <div class="pricing-main">450 <small>Kč / žák</small></div>
+                                <div class="pricing-sub">900 Kč balíček</div>
                                     </td>
                                     <td>
-                                        <div class="price-main">420 <small>Kč / žák</small></div>
-                                        <div class="price-sub">4 200 Kč balíček</div>
+                                        <div class="pricing-main">420 <small>Kč / žák</small></div>
+                                        <div class="pricing-sub">4 200 Kč balíček</div>
                                     </td>
                                     <td class="pricing-col--best">
-                                        <div class="price-main">400 <small>Kč / žák</small></div>
-                                        <div class="price-sub">8 000 Kč balíček</div>
+                                        <div class="pricing-main">400 <small>Kč / žák</small></div>
+                                        <div class="pricing-sub">8 000 Kč balíček</div>
                                     </td>
                                 </tr>
 
                                 <tr>
                                     <th scope="row">
-                                        <div class="price-label">
+                                        <div class="pricing-label">
                                             3 studenti
-                                            <div class="price-sub">online</div>
+                                            <div class="pricing-sub">online</div>
                                         </div>
                                     </th>
                                     <td>
-                                        <div class="price-main">420 <small>Kč / žák</small></div>
-                                <div class="price-sub">1 260 Kč balíček</div>
+                                        <div class="pricing-main">420 <small>Kč / žák</small></div>
+                                <div class="pricing-sub">1 260 Kč balíček</div>
                                     </td>
                                     <td>
-                                        <div class="price-main">400 <small>Kč / žák</small></div>
-                                        <div class="price-sub">4 000 Kč balíček</div>
+                                        <div class="pricing-main">400 <small>Kč / žák</small></div>
+                                        <div class="pricing-sub">4 000 Kč balíček</div>
                                     </td>
                                     <td class="pricing-col--best pricing-cell--highlight">
-                                        <div class="price-main">370 <small>Kč / žák</small></div>
-                                        <div class="price-sub">7 400 Kč balíček</div>
+                                        <div class="pricing-main">370 <small>Kč / žák</small></div>
+                                        <div class="pricing-sub">7 400 Kč balíček</div>
                                     </td>
                                 </tr>
                                 </tbody>
@@ -397,7 +368,7 @@
                 </div>
 
                 <div class="tab-pane fade" id="pricing-vs" role="tabpanel" aria-labelledby="vs-tab" tabindex="0">
-                    <h3 class="h5 fw-bold mb-1">Ceník pro studenty vysokých škol</h3>
+                    <h3 class="pricing-title h5 fw-bold mb-1">Ceník pro studenty vysokých škol</h3>
                     <p class="text-body-secondary small mb-3">Cena za lekci nebo balíček podle počtu studentů.</p>
                     <div class="pricing-table-wrap">
                         <div class="table-responsive">
@@ -415,21 +386,21 @@
                                 <tbody>
                                 <tr>
                                     <th scope="row">
-                                        <div class="price-label">
+                                        <div class="pricing-label">
                                             1 student
-                                            <div class="price-sub">prezenčně/online</div>
+                                            <div class="pricing-sub">prezenčně/online</div>
                                         </div>
                                     </th>
                                     <td>
-                                        <div class="price-main">650 <small>Kč</small></div>
+                                        <div class="pricing-main">650 <small>Kč</small></div>
                                     </td>
                                     <td>
-                                        <div class="price-main">600 <small>Kč / h</small></div>
-                                        <div class="price-sub">6 000 Kč balíček</div>
+                                        <div class="pricing-main">600 <small>Kč / h</small></div>
+                                        <div class="pricing-sub">6 000 Kč balíček</div>
                                     </td>
                                     <td class="pricing-col--best pricing-cell--highlight">
-                                        <div class="price-main">550 <small>Kč / h</small></div>
-                                        <div class="price-sub">11 000 Kč balíček</div>
+                                        <div class="pricing-main">550 <small>Kč / h</small></div>
+                                        <div class="pricing-sub">11 000 Kč balíček</div>
                                     </td>
                                 </tr>
                                 </tbody>
@@ -441,23 +412,23 @@
             <div class="mt-4">
                 <p class="pricing-legend-title">Důležité informace k výuce a platbě</p>
                 <dl class="pricing-legend-grid mb-0">
-                    <div class="pricing-legend-item">
+                    <div class="pricing-legend-item pricing-legend-item--full">
                         <dt>Zkušební lekce</dt>
                         <dd>Před zakoupením balíčku si můžete objednat 1 samostatnou zkušební lekci (odpovídá ceně samostatné lekce, dle ceníku).</dd>
                     </div>
-                    <div class="pricing-legend-item pricing-legend-item--half">
+                    <div class="pricing-legend-item">
                         <dt>Prezenční výuka</dt>
                         <dd>Probíhá osobně v Ostravě-Porubě (individuálně pro 1 žáka nebo ve dvojici). <u>Platba probíhá v hotovosti na místě.</u></dd>
                     </div>
-                    <div class="pricing-legend-item pricing-legend-item--half">
+                    <div class="pricing-legend-item">
                         <dt>Online výuka</dt>
                         <dd>Probíhá individuálně (1 žák) nebo ve skupince (3 žáci).</dd>
                     </div>
-                    <div class="pricing-legend-item">
+                    <div class="pricing-legend-item pricing-legend-item--full">
                         <dt>Otevírání skupin</dt>
                         <dd>Výuka v prezenční dvojici i v online trojici se otevírá pouze po přihlášení celé skupinky společně (např. spolužáci či kamarádi).</dd>
                     </div>
-                    <div class="pricing-legend-item pricing-legend-item--inline">
+                    <div class="pricing-legend-item pricing-legend-item--full pricing-legend-item--inline">
                         <dt>Zrušení lekce</dt>
                         <dd>Prosím aspoň 24 hodin předem.</dd>
                     </div>
@@ -477,9 +448,9 @@
                         <img src="img/about.png" class="img-fluid rounded" alt="Lektorka Eliška Nováková">
                     </div>
                     <div id="about-container-content-bio-wrapper" class="col-sm-6 p-3">
-                        <div id="about-container-content-bio" class="p-1 card text-bg-dark" style="border: 0px;">
+                        <div id="about-container-content-bio" class="p-1 card text-bg-dark border-0">
                             <div class="card-title d-flex justify-content-between">
-                                <h3 style="font-size: 32px;">Eliška Nováková</h3>
+                                <h3>Eliška Nováková</h3>
                                 <a href="https://www.linkedin.com/in/eli%C5%A1ka-nov%C3%A1kov%C3%A1-3545b7182/">
                                     <img src="img/linkedin_logo.png" width="41" class="rounded img-fluid" alt="Linkedin">
                                 </a>
@@ -501,45 +472,45 @@
             <hr>
             <div class="p-3">
                 <div class="row lh-1">
-                    <!-- Levý sloupec: Kontakt a Výuka -->
+                    <!-- Left column: Kontakt a Výuka -->
                     <div class="col-md-6">
                         <h3 class="h5 fw-bold mb-3">Osobní kontakt & výuka</h3>
                         <div class="mb-3">
                             <span class="fw-semibold">Ing. Eliška Nováková</span>
                         </div>
                         <div class="mb-3">
-                            <img src="img/phone-call.png" alt="Telefon" width="20" height="20" class="me-2 mt-1 flex-shrink-0">
-                            <a href=tel:+420605814378" class="link-secondary">
+                            <img src="img/phone-call.png" alt="Telefon" width="20" height="20" class="me-2 mt-1">
+                            <a href="tel:+420605814378" class="link-secondary">
                             +420 605 814 378
                             </a>
                         </div>
                         <div class="mb-3">
-                            <img src="img/email.png" alt="Email" width="20" height="20" class="me-2 mt-1 flex-shrink-0">
+                            <img src="img/email.png" alt="Email" width="20" height="20" class="me-2 mt-1">
                             <a href="mailto:novakova.ell@seznam.cz" class="link-secondary">
                                 novakova.ell@seznam.cz
                             </a>
                         </div>
                         <div class="mb-3">
-                            <img src="img/location-pin.png" alt="Místo" width="20" height="20" class="me-2 mt-1 flex-shrink-0">
+                            <img src="img/location-pin.png" alt="Místo" width="20" height="20" class="me-2 mt-1">
                             <span>Ostrava-Poruba (osobně)</span>
                         </div>
                         <div class="mb-3">
-                            <img src="img/laptop.png" alt="Online" width="20" height="20" class="me-2 mt-1 flex-shrink-0">
+                            <img src="img/laptop.png" alt="Online" width="20" height="20" class="me-2 mt-1">
                             <span>Online výuka přes Google Meet</span>
                         </div>
                     </div>
-                    <!-- Pravý sloupec: Fakturační údaje -->
+                    <!-- Right column: Fakturační údaje -->
                     <div class="col-md-6">
                         <h3 class="h5 fw-bold mb-3">Fakturační údaje (Sídlo)</h3>
                         <div class="mb-3">
                             <span class="fw-semibold">Ing. Eliška Nováková</span>
                         </div>
                         <div class="mb-3">
-                            <img src="img/location-pin.png" alt="Místo" width="20" height="20" class="me-2 mt-1 flex-shrink-0">
+                            <img src="img/location-pin.png" alt="Místo" width="20" height="20" class="me-2 mt-1">
                             <span>Karlova Studánka 86, 793 24 Karlova Studánka</span>
                         </div>
                         <div class="mb-3">
-                            <img src="img/license.png" alt="IČO" width="20" height="20" class="me-2 mt-1 flex-shrink-0">
+                            <img src="img/license.png" alt="IČO" width="20" height="20" class="me-2 mt-1">
                             <span>IČO: 24575038</span>
                         </div>
                         <div class="mb-3">
@@ -549,16 +520,13 @@
                 </div>
             </div>
         </div>
-        <div id="comments" class="container col-lg-5">
+        <div id="comments" class="container col-lg-5 mb-4">
             <hr>
             <h2>Komentáře</h2>
             <hr>
             <div class="p-3">
                 <div class="fb-comments" data-href="https://www.pratelske-doucovani.cz/" data-width="" data-numposts="5"></div>
             </div>
-        </div>
-        <!-- Blank space in the end of the page -->
-        <div class="p-4">
         </div>
         <div id="footer" class="container-fluid text-bg-dark">
             <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
