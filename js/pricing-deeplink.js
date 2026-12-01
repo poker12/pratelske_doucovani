@@ -1,9 +1,9 @@
-// Deep link na záložky ceníku: #pricing-zs | #pricing-ss | #pricing-vs
+// Deep link to pricing tabs: #pricing-zs | #pricing-ss | #pricing-vs
 (function () {
-    // Bez Bootstrapu (např. výpadek CDN) skript nic nedělá a nehází chyby
+    // Without Bootstrap (e.g. CDN outage) the script does nothing and throws no errors
     if (typeof bootstrap === 'undefined') return;
 
-    // ID záložek se berou z DOM, aby seznam nebylo nutné udržovat ručně
+    // Read tab IDs from the DOM so the list does not have to be maintained by hand
     var TAB_IDS = Array.prototype.map.call(
         document.querySelectorAll('#pricingTabs [data-bs-target]'),
         function (btn) { return btn.getAttribute('data-bs-target').slice(1); }
@@ -22,7 +22,7 @@
         if (scroll) document.getElementById('prices').scrollIntoView();
     }
 
-    // Při načtení posouvat jen u návštěvy odkazem; reload a zpětná navigace zůstanou na místě
+    // Scroll on load only when arriving via a link; reload and back navigation stay in place
     window.addEventListener('load', function () {
         var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
         var fromLink = !nav || nav.type === 'navigate';
@@ -30,7 +30,7 @@
     });
     window.addEventListener('hashchange', function () { showFromHash(true); });
 
-    // Po ručním přepnutí záložky zapsat její ID do hashe (replaceState nespustí hashchange)
+    // After a manual tab switch, write its ID into the hash (replaceState does not trigger hashchange)
     document.querySelectorAll('#pricingTabs [data-bs-target]').forEach(function (btn) {
         btn.addEventListener('shown.bs.tab', function () {
             var id = btn.getAttribute('data-bs-target').slice(1);

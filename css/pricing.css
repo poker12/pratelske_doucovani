@@ -1,25 +1,27 @@
 /* =========================================================
-   Ceník: proměnné, záložky, tabulka, legenda, mobilní verze
+   Ceník: variables, tabs, table, legend, mobile
    ========================================================= */
 
-/* --- Barvy (platí jen uvnitř #prices) --- */
+/* --- Colors and radii (applies only inside #prices) --- */
 #prices {
-  --pr-ink: #212529;
-  --pr-mid: #495057;
-  --pr-tint: rgba(var(--bs-body-color-rgb), 0.05);
-  --pr-tint-strong: rgba(var(--bs-body-color-rgb), 0.10);
-  --pr-line: rgba(var(--bs-body-color-rgb), 0.12);
+  --pricing-ink: #212529;
+  --pricing-mid: #495057;
+  --pricing-tint: rgba(var(--bs-body-color-rgb), 0.05);
+  --pricing-tint-strong: rgba(var(--bs-body-color-rgb), 0.10);
+  --pricing-line: rgba(var(--bs-body-color-rgb), 0.12);
+  --pricing-radius-lg: 1rem;
+  --pricing-radius-md: 0.75rem;
 }
 
-/* Nadpis tabulky s akcentem */
-#prices h3 {
-  border-left: 3px solid var(--pr-ink);
+/* Table heading with accent */
+.pricing-title {
+  border-left: 3px solid var(--pricing-ink);
   padding-left: 0.6rem;
 }
 
-/* --- Záložky ZŠ / SŠ / VŠ (podtržení) --- */
+/* --- ZŠ / SŠ / VŠ tabs (underline) --- */
 .pricing-tabs {
-  border-bottom: 1px solid var(--pr-line);
+  border-bottom: 1px solid var(--pricing-line);
 }
 
 .pricing-tabs .nav-link {
@@ -33,16 +35,16 @@
 }
 
 .pricing-tabs .nav-link.active {
-  color: var(--pr-ink);
-  border-bottom-color: var(--pr-ink);
+  color: var(--pricing-ink);
+  border-bottom-color: var(--pricing-ink);
 }
 
 .pricing-tabs .nav-link:focus-visible {
-  outline: 2px solid var(--pr-ink);
+  outline: 2px solid var(--pricing-ink);
   outline-offset: 2px;
 }
 
-.price-tab-from {
+.pricing-tab-from {
   font-size: 0.7rem;
   font-weight: 500;
   color: var(--bs-secondary-color);
@@ -54,9 +56,9 @@
   }
 }
 
-/* --- Tabulka: obal, záhlaví, buňky --- */
+/* --- Table: wrapper, header, cells --- */
 .pricing-table-wrap {
-  border-radius: 1rem;
+  border-radius: var(--pricing-radius-lg);
   overflow: hidden;
   background: var(--bs-body-bg);
 }
@@ -65,7 +67,7 @@
   font-variant-numeric: tabular-nums;
 }
 
-/* První sloupec se smrští na šířku obsahu (text + badge) + padding */
+/* First column shrinks to content width (text + badge) + padding */
 .pricing-table th:first-child {
   width: 1%;
 }
@@ -74,7 +76,7 @@
   width: 24%;
 }
 
-.price-label {
+.pricing-label {
   width: fit-content;
 }
 
@@ -87,7 +89,7 @@
   font-size: 0.95rem;
   font-weight: 600;
   color: var(--bs-white);
-  background-color: var(--pr-ink);
+  background-color: var(--pricing-ink);
   border-bottom: 0;
   text-align: center;
 }
@@ -97,7 +99,7 @@
 }
 
 .pricing-table thead th.pricing-col--best {
-  background-color: var(--pr-mid);
+  background-color: var(--pricing-mid);
 }
 
 .pricing-table tbody th[scope="row"],
@@ -109,17 +111,17 @@
   font-weight: 600;
   white-space: nowrap;
   background-color: var(--bs-tertiary-bg);
-  border-right: 1px solid var(--pr-line);
+  border-right: 1px solid var(--pricing-line);
 }
 
 .pricing-table tbody td {
-  border-color: var(--pr-line);
-  border-left: 1px solid var(--pr-line);
+  border-color: var(--pricing-line);
+  border-left: 1px solid var(--pricing-line);
   text-align: center;
 }
 
-/* --- Ceny v buňkách --- */
-.price-main {
+/* --- Prices in cells --- */
+.pricing-main {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
@@ -130,20 +132,20 @@
   line-height: 1.25;
 }
 
-.price-main small {
+.pricing-main small {
   font-size: 0.75rem;
   font-weight: 500;
   color: var(--bs-secondary-color);
 }
 
-.price-sub {
+.pricing-sub {
   font-size: 0.75rem;
   color: var(--bs-secondary-color);
   margin-top: 0.2rem;
 }
 
-/* Forma výuky jako štítek u názvu řádku */
-.pricing-table tbody th[scope="row"] .price-sub {
+/* Teaching format as a label on the row heading (label is always inside .pricing-label) */
+.pricing-label .pricing-sub {
   display: table;
   font-size: 0.7rem;
   color: var(--bs-body-color);
@@ -154,21 +156,21 @@
   margin-top: 0.2rem;
 }
 
-/* Zvýraznění sloupce a doporučené buňky */
+/* Highlighted column and recommended cells */
 .pricing-table tbody td.pricing-col--best {
-  background-color: var(--pr-tint);
+  background-color: var(--pricing-tint);
 }
 
 .pricing-table tbody td.pricing-cell--highlight {
-  background-color: var(--pr-tint-strong);
-  box-shadow: inset 0 0 0 2px var(--pr-ink);
+  background-color: var(--pricing-tint-strong);
+  box-shadow: inset 0 0 0 2px var(--pricing-ink);
 }
 
-/* --- Legenda pod ceníkem: mřížka karet --- */
+/* --- Legend below the pricing table: card grid --- */
 .pricing-legend-title {
   font-size: 0.85rem;
   font-weight: 700;
-  color: var(--pr-ink);
+  color: var(--pricing-ink);
   margin-bottom: 0.6rem;
 }
 
@@ -178,21 +180,21 @@
   gap: 0.5rem;
 }
 
+/* Default card is half-width (auto); --full spans the full width */
 .pricing-legend-item {
-  grid-column: 1 / -1;
   background-color: var(--bs-tertiary-bg);
-  border-radius: 0.75rem;
+  border-radius: var(--pricing-radius-md);
   padding: 0.7rem 0.9rem;
 }
 
-.pricing-legend-item--half {
-  grid-column: auto;
+.pricing-legend-item--full {
+  grid-column: 1 / -1;
 }
 
 .pricing-legend-item dt {
   font-size: 0.8rem;
   font-weight: 600;
-  color: var(--pr-ink);
+  color: var(--pricing-ink);
   margin-bottom: 0.15rem;
 }
 
@@ -214,8 +216,8 @@
   margin-bottom: 0;
 }
 
-/* --- Mobil (do 575.98px): všechna přepsání na jednom místě --- */
-@media (max-width: 575.98px) {
+/* --- Mobile (up to 576px): all overrides in one place --- */
+@media (max-width: 576px) {
   .pricing-table thead th {
     padding: 0.6rem 0.35rem;
     font-size: 0.8rem;
@@ -231,15 +233,15 @@
     padding: 0.6rem 0.35rem;
   }
 
-  .price-main {
+  .pricing-main {
     font-size: 1rem;
   }
 
-  .price-main small {
+  .pricing-main small {
     font-size: 0.65rem;
   }
 
-  .price-sub {
+  .pricing-sub {
     font-size: 0.65rem;
   }
 

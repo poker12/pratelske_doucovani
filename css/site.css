@@ -1,8 +1,8 @@
 /* =========================================================
-   Hlavní stránka: hero obrázek a utility dříve inline ve stylu
+   Home page: hero image and utilities
    ========================================================= */
 
-/* Hero obrázek s překryvným nadpisem */
+/* Hero image with overlaid heading */
 .main-caption-wrapper {
   display: inline-block;
   position: relative;
@@ -30,12 +30,12 @@
   font-size: 24px;
 }
 
-/* Tlustší oddělovací čára */
+/* Thicker divider line */
 .hr-thick {
   border: 1px solid;
 }
 
-/* Jméno lektorky v kartě "O lektorce" */
+/* Name of the lecturer in the "O lektorce" card */
 .card-title h3 {
   font-size: 32px;
 }
