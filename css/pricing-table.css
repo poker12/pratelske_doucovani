@@ -12,11 +12,19 @@
 
 .pricing-table {
   font-variant-numeric: tabular-nums;
-  table-layout: fixed;
 }
 
+/* První sloupec se smrští na šířku obsahu (text + badge) + padding */
 .pricing-table th:first-child {
+  width: 1%;
+}
+
+.pricing-table thead th:not(:first-child) {
   width: 24%;
+}
+
+.price-label {
+  width: fit-content;
 }
 
 .pricing-table tbody tr:last-child > * {
@@ -87,7 +95,7 @@
   border: 1px solid var(--bs-border-color);
   border-radius: 999px;
   padding: 0.1rem 0.55rem;
-  margin-top: 0.35rem;
+  margin-top: 0.2rem;
 }
 
 .pricing-table tbody td.pricing-col--best {
