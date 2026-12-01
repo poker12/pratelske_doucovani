@@ -3,7 +3,11 @@
     // Bez Bootstrapu (např. výpadek CDN) skript nic nedělá a nehází chyby
     if (typeof bootstrap === 'undefined') return;
 
-    var TAB_IDS = ['pricing-zs', 'pricing-ss', 'pricing-vs'];
+    // ID záložek se berou z DOM, aby seznam nebylo nutné udržovat ručně
+    var TAB_IDS = Array.prototype.map.call(
+        document.querySelectorAll('#pricingTabs [data-bs-target]'),
+        function (btn) { return btn.getAttribute('data-bs-target').slice(1); }
+    );
 
     function buttonFor(id) {
         return document.querySelector('#pricingTabs [data-bs-target="#' + id + '"]');

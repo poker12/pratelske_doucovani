@@ -1,0 +1,253 @@
+/* =========================================================
+   Ceník: proměnné, záložky, tabulka, legenda, mobilní verze
+   ========================================================= */
+
+/* --- Barvy (platí jen uvnitř #prices) --- */
+#prices {
+  --pr-ink: #212529;
+  --pr-mid: #495057;
+  --pr-tint: rgba(var(--bs-body-color-rgb), 0.05);
+  --pr-tint-strong: rgba(var(--bs-body-color-rgb), 0.10);
+  --pr-line: rgba(var(--bs-body-color-rgb), 0.12);
+}
+
+/* Nadpis tabulky s akcentem */
+#prices h3 {
+  border-left: 3px solid var(--pr-ink);
+  padding-left: 0.6rem;
+}
+
+/* --- Záložky ZŠ / SŠ / VŠ (podtržení) --- */
+.pricing-tabs {
+  border-bottom: 1px solid var(--pr-line);
+}
+
+.pricing-tabs .nav-link {
+  min-height: 3.5rem;
+  padding: 0.45rem 0.75rem;
+  line-height: 1.2;
+  font-weight: 600;
+  color: var(--bs-secondary-color);
+  border-bottom: 3px solid transparent;
+  margin-bottom: -1px;
+}
+
+.pricing-tabs .nav-link.active {
+  color: var(--pr-ink);
+  border-bottom-color: var(--pr-ink);
+}
+
+.pricing-tabs .nav-link:focus-visible {
+  outline: 2px solid var(--pr-ink);
+  outline-offset: 2px;
+}
+
+.price-tab-from {
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--bs-secondary-color);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #pricingTabContent .tab-pane {
+    transition: none;
+  }
+}
+
+/* --- Tabulka: obal, záhlaví, buňky --- */
+.pricing-table-wrap {
+  border-radius: 1rem;
+  overflow: hidden;
+  background: var(--bs-body-bg);
+}
+
+.pricing-table {
+  font-variant-numeric: tabular-nums;
+}
+
+/* První sloupec se smrští na šířku obsahu (text + badge) + padding */
+.pricing-table th:first-child {
+  width: 1%;
+}
+
+.pricing-table thead th:not(:first-child) {
+  width: 24%;
+}
+
+.price-label {
+  width: fit-content;
+}
+
+.pricing-table tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+.pricing-table thead th {
+  padding: 1rem 1.25rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--bs-white);
+  background-color: var(--pr-ink);
+  border-bottom: 0;
+  text-align: center;
+}
+
+.pricing-table thead th:first-child {
+  background-color: var(--bs-body-bg);
+}
+
+.pricing-table thead th.pricing-col--best {
+  background-color: var(--pr-mid);
+}
+
+.pricing-table tbody th[scope="row"],
+.pricing-table tbody td {
+  padding: 1.125rem 1.25rem;
+}
+
+.pricing-table tbody th[scope="row"] {
+  font-weight: 600;
+  white-space: nowrap;
+  background-color: var(--bs-tertiary-bg);
+  border-right: 1px solid var(--pr-line);
+}
+
+.pricing-table tbody td {
+  border-color: var(--pr-line);
+  border-left: 1px solid var(--pr-line);
+  text-align: center;
+}
+
+/* --- Ceny v buňkách --- */
+.price-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.25rem;
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.price-main small {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--bs-secondary-color);
+}
+
+.price-sub {
+  font-size: 0.75rem;
+  color: var(--bs-secondary-color);
+  margin-top: 0.2rem;
+}
+
+/* Forma výuky jako štítek u názvu řádku */
+.pricing-table tbody th[scope="row"] .price-sub {
+  display: table;
+  font-size: 0.7rem;
+  color: var(--bs-body-color);
+  background-color: var(--bs-body-bg);
+  border: 1px solid var(--bs-border-color);
+  border-radius: 999px;
+  padding: 0.1rem 0.55rem;
+  margin-top: 0.2rem;
+}
+
+/* Zvýraznění sloupce a doporučené buňky */
+.pricing-table tbody td.pricing-col--best {
+  background-color: var(--pr-tint);
+}
+
+.pricing-table tbody td.pricing-cell--highlight {
+  background-color: var(--pr-tint-strong);
+  box-shadow: inset 0 0 0 2px var(--pr-ink);
+}
+
+/* --- Legenda pod ceníkem: mřížka karet --- */
+.pricing-legend-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--pr-ink);
+  margin-bottom: 0.6rem;
+}
+
+.pricing-legend-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.pricing-legend-item {
+  grid-column: 1 / -1;
+  background-color: var(--bs-tertiary-bg);
+  border-radius: 0.75rem;
+  padding: 0.7rem 0.9rem;
+}
+
+.pricing-legend-item--half {
+  grid-column: auto;
+}
+
+.pricing-legend-item dt {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--pr-ink);
+  margin-bottom: 0.15rem;
+}
+
+.pricing-legend-item dd {
+  margin: 0;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: var(--bs-secondary-color);
+}
+
+.pricing-legend-item--inline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 0.5rem;
+}
+
+.pricing-legend-item--inline dt {
+  margin-bottom: 0;
+}
+
+/* --- Mobil (do 575.98px): všechna přepsání na jednom místě --- */
+@media (max-width: 575.98px) {
+  .pricing-table thead th {
+    padding: 0.6rem 0.35rem;
+    font-size: 0.8rem;
+  }
+
+  .pricing-table tbody th[scope="row"] {
+    padding: 0.6rem 0.4rem;
+    white-space: normal;
+    font-size: 0.85rem;
+  }
+
+  .pricing-table tbody td {
+    padding: 0.6rem 0.35rem;
+  }
+
+  .price-main {
+    font-size: 1rem;
+  }
+
+  .price-main small {
+    font-size: 0.65rem;
+  }
+
+  .price-sub {
+    font-size: 0.65rem;
+  }
+
+  .pricing-legend-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pricing-legend-item {
+    padding: 0.6rem 0.75rem;
+  }
+}
