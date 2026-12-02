@@ -39,3 +39,8 @@
 .card-title h3 {
   font-size: 32px;
 }
+
+/* Contact cards: never narrower than the longest unbreakable text (e.g. e-mail) */
+.contact-col {
+  min-width: min-content;
+}
