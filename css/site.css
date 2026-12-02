@@ -44,3 +44,39 @@
 .contact-col {
   min-width: min-content;
 }
+
+/* Social links in the footer */
+.social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  transition: transform 0.15s ease;
+}
+
+.social-link img {
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+/* Footer social icons: invert for the dark footer background */
+#footer .social-link img {
+  filter: invert(1);
+}
+
+.social-link:hover,
+.social-link:focus-visible {
+  transform: translateY(-3px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .social-link {
+    transition: none;
+  }
+
+  .social-link:hover,
+  .social-link:focus-visible {
+    transform: none;
+  }
+}
