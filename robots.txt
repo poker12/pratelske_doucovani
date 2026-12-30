@@ -1,1 +1,4 @@
-sitemap: https://www.pratelske-doucovani.cz/sitemap.xml
+User-agent: *
+Allow: /
+
+Sitemap: https://www.pratelske-doucovani.cz/sitemap.xml
